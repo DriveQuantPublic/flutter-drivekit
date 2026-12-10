@@ -1,3 +1,7 @@
+# 3.1.0
+
+    - Update DriveKit version for Android and iOS to 4.2.0
+
 # 3.0.0
 
     - Update DriveKit version for Android and iOS to 4.1.0
